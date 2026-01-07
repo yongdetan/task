@@ -39,7 +39,8 @@ public class Task {
     @Column(name = "updated", nullable = false)
     private Instant updated;
 
-    public Task(String title, String description, LocalDate dueDate, TaskStatus status, TaskPriority priority, Instant created, Instant updated) {
+    public Task(UUID id, String title, String description, LocalDate dueDate, TaskStatus status, TaskPriority priority, Instant created, Instant updated) {
+        this.id = id;
         this.title = title;
         this.description = description;
         this.dueDate = dueDate;
