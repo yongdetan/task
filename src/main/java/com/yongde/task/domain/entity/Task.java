@@ -50,6 +50,10 @@ public class Task {
         this.updated = updated;
     }
 
+    public Task() {
+
+    }
+
     public UUID getId() {
         return id;
     }

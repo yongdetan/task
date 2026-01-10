@@ -6,6 +6,7 @@ import com.yongde.task.domain.entity.TaskStatus;
 import java.time.LocalDate;
 import java.util.UUID;
 
+// Response Dto (what client receives)
 public record TaskDto(
         UUID id,
         String title,

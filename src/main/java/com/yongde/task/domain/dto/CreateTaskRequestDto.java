@@ -9,6 +9,7 @@ import org.hibernate.validator.constraints.Length;
 
 import java.time.LocalDate;
 
+// Create Request Dto (what client sends)
 public record CreateTaskRequestDto(
         @NotBlank(message = ERROR_MESSAGE_TITLE_LENGTH)
         @Length(max = 255, message = ERROR_MESSAGE_TITLE_LENGTH)
